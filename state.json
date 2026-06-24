@@ -1,0 +1,37 @@
+{
+  "account_number": "496524414",
+  "goal": 2000,
+  "watchlist": ["RKLB", "ASTS", "LUNR", "IONQ", "NVDA", "PLTR", "AMD"],
+  "strategy": {
+    "buy_filter": "price > SMA20 AND RSI14 between 45 and 75",
+    "buy_count": "top 2 momentum leaders passing filter",
+    "sizing": "conviction-based: dominant candidate gets full available cash, comparable candidates split proportional to relative momentum score",
+    "sell_rules": {
+      "stop_loss_pct": -10,
+      "partial_profit_pct": 15,
+      "full_exit_pct": 30,
+      "rsi_overbought": 80
+    }
+  },
+  "circuit_breaker": {
+    "daily_drawdown_trigger_pct": -15,
+    "market_check_symbol": "SPY",
+    "market_down_threshold_pct": -1.5,
+    "tripped": false,
+    "tripped_at": null,
+    "tripped_reason": null,
+    "note": "Account has no margin/short approval. On trip: if SPY also down beyond threshold, treat as systemic and go to standby (pause new buys, do not attempt short positions). If SPY is fine, treat as idiosyncratic and pause for manual review."
+  },
+  "daily_baseline": {
+    "date": "2026-06-23",
+    "starting_account_value": 98.01115668
+  },
+  "partial_profit_taken": {
+    "IONQ": false,
+    "PLTR": false,
+    "ASTS": false
+  },
+  "last_run_at": "2026-06-23T09:33:00-04:00",
+  "paused": false,
+  "pause_reason": null
+}
